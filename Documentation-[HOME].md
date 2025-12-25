@@ -1,9 +1,5 @@
-# 🖥️ Developer Documentation:
-
-This is the documentation for the developers that want to integrate my datapack library to further boost their datapack coding.
-
 # 📄 Table of contents
- - [Movement Predicates](https://github.com/TheBlackSwitch/switch-lib/wiki/Documentation-%5BHOME%5D#movement-predicates)
+ ### [Movement Predicates](https://github.com/TheBlackSwitch/switch-lib/wiki/Documentation-%5BHOME%5D#movement-predicates)
 
 # ✨ Features:
 
