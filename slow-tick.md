@@ -28,6 +28,7 @@ execute if score #10 tbs.slow_tick = #10 tbs.random_delay as @a at @s run playso
 
 # Enabling
 
-This feature should be enabled by running: ```mcfunction
+This feature should be enabled by running: 
+```mcfunction
 function #theblackswitch:<version>/slow_tick/enable
 ```
