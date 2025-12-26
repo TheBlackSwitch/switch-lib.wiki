@@ -45,8 +45,7 @@ If you're missing some features or you just want to help improve this library, f
  4. Optimize as much as possible
  5. When passing arguments to functions, prefer using storages instead of macros
  6. Seporate each feature in an organized folder structure
- 7. Place your private functions in a ``z.private`` folder within your feature folder (the z is there to make the function appear at the bottom)
- 8. Use function tags when needed instead of functions calling functions
+ 8. Use function tags as an interface for the user, this will also be needed for valid version resolution
  9. Tags should never override
  10. Tags should always have their values not required
  11. You can (but don't have to) add some debug logging messages. If you do so, please follow the conventions explained in the [debug section](Home#debugging)
