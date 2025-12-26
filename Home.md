@@ -41,4 +41,4 @@ If you're missing some features or you just want to help improve this library, f
  10. Document your feature
 
 # 👍Check my other stuff
-If you find this library useful, maby check out [my other projects](https://theblackswitch.com/) or give me a [small donation](buymeacoffee.com/theblackswitch)
+If you find this library useful, maby check out [my other projects](https://theblackswitch.com/) or give me a [small donation](https://buymeacoffee.com/theblackswitch)
