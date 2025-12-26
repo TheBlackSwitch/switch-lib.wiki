@@ -32,7 +32,7 @@ If you need some debug info, you can add the tag ``tbs.debug`` to yourself. This
 
 When the datapack loads, it will check if there is a player online with said tag and set the ``#tbs-<version>.debug_enabled`` score for the objective ``#tbs-<version>.server_data`` to 1. That way we can optimize our debug checks to only a single score instead of a full on player selector. Here is an example of how debug may be written internally in the datapack:
 ```mcfunction
-execute if score #tbs-v2.0.debug_enabled tbs-v2.0.server run tellraw @a[tag=tbs.debug] [{"text":"Hello World! Score value: "},{"score":{"name":"example","objective":"score"}}]
+execute if score #tbs-v2.0.debug_enabled tbs.server_data run tellraw @a[tag=tbs.debug] [{"text":"Hello World! Score value: "},{"score":{"name":"example","objective":"score"}}]
 
 # please note that the version numbers may be different
 ```
