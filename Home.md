@@ -45,7 +45,7 @@ If you're missing some features or you just want to help improve this library, f
  11. You can (but don't have to) add some debug logging messages. Here is an example ```mcfunction
 execute if score #tbs-v2.0.debug_enabled tbs-v2.0.server run tellraw @a[tag=tbs.debug] {"text":"Hello World"}
 ```
- 11. Document your feature
+ 12. Document your feature
 
 # 👍Check my other stuff
 If you find this library useful, maby check out [my other projects](https://theblackswitch.com/) or give me a [small donation](https://buymeacoffee.com/theblackswitch)
