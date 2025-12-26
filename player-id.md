@@ -5,7 +5,7 @@ The player ID system is useful for linking entities with a player. Each player w
 Each player has a unique ID stored in the scoreboard ``tbs.ID``.
 
 You can check if a player's ID score matches the score of a fake player called ``#search`` using a predicate:
-```mcfuncion
+```mcfunction
 execute if predicate theblackswitch:<version>/<patch>/player_id/matches_search run ...
 ```
 
