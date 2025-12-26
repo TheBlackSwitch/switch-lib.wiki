@@ -38,7 +38,8 @@ If you're missing some features or you just want to help improve this library, f
  7. Place your private functions in a ``z.private`` folder within your feature folder (the z is there to make the function appear at the bottom)
  8. Use function tags when needed instead of functions calling functions
  9. Tags should never override
- 10. Document your feature
+ 10. Tags should always have their values not required
+ 11. Document your feature
 
 # 👍Check my other stuff
 If you find this library useful, maby check out [my other projects](https://theblackswitch.com/) or give me a [small donation](https://buymeacoffee.com/theblackswitch)
