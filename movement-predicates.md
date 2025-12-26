@@ -27,3 +27,7 @@ execute if predicate theblackswitch:v2.0/patch-0/movement/none
 
 # please note that your versions may be different
 ```
+
+# enabling
+
+**This feature is enabled by default and always accessable**
