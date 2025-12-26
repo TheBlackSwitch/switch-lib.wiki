@@ -25,3 +25,9 @@ execute if score #60 tbs.slow_tick matches 23 as @e[type=#example:tamable,nbt={T
 # randomize the sound so it doesn't sound repetetive and sounds as one long sound
 execute if score #10 tbs.slow_tick = #10 tbs.random_delay as @a at @s run playsound minecraft:block.beacon.ambient master @s ~ ~ ~ 1 1.2
 ```
+
+# Enabling
+
+This feature should be enabled by running: ```mcfunction
+function #theblackswitch:<version>/slow_tick/enable
+```
