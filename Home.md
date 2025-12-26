@@ -5,7 +5,7 @@ Welcome to the switch-lib documentation. Here you can find short refrences and e
 
 # 📎Vscode snippets:
   I've added **vscode snippets** for almost **all** the **features** so you can for example, easily import a motion check predicate in your code.
-  You'll find them in the ``.vscode`` folder in this repo. To apply them to your vscode workspace, make a ``.vscode`` folder in your **root workspace folder** and place the snippets file in there. Now you can use them just start typing the feature you want
+  You'll find them in the ``.vscode`` folder in this repo. **switch_lib_user.code-snippets** is intended for library users and **switch_lib_dev.code-snippets** is intended for developing the library itself. To apply them to your vscode workspace, make a ``.vscode`` folder in your **root workspace folder** and **place** the snippets file in **there**. Now you can use them, just start typing the feature you want and it will auto suggest command lines to import.
 
 # 🏷️Versioning:
   The datapack uses [semantic versioning](https://semver.org): major.minor.patch:
