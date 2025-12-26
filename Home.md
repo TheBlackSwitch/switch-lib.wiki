@@ -26,7 +26,6 @@ Welcome to the switch-lib documentation. Here you can find short refrences and e
  - [Newtonian Sqrt Approximation](https://github.com/TheBlackSwitch/switch-lib/wiki/math#sqrt)
  - [Useful Tags](https://github.com/TheBlackSwitch/switch-lib/wiki/tags)
  - [Useful Scoreboards](https://github.com/TheBlackSwitch/switch-lib/wiki/scoreboards)
- - [Useful Teams](https://github.com/TheBlackSwitch/switch-lib/wiki/teams)
 
 # 🪲Debugging
 If you need some debug info, you can add the tag ``tbs.debug`` to yourself. This will log all debug to your chat once you've reloaded.
