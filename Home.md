@@ -24,6 +24,8 @@ Welcome to the switch-lib documentation. Here you can find short refrences and e
  - [Movement Easing](https://github.com/TheBlackSwitch/switch-lib/wiki/easing)
  - [Random Predicates](https://github.com/TheBlackSwitch/switch-lib/wiki/random-predicates)
  - [Newtonian Sqrt Approximation](https://github.com/TheBlackSwitch/switch-lib/wiki/math#sqrt)
+ - [Useful Tags](https://github.com/TheBlackSwitch/switch-lib/wiki/tags)
+ - [Useful Scoreboards](https://github.com/TheBlackSwitch/switch-lib/wiki/scoreboards)
 
 # 🤝Contributing
 If you're missing some features or you just want to help improve this library, feel free to contribute as long as you follow our contribution guidelines:
