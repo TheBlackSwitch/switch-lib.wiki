@@ -1,7 +1,7 @@
 Welcome to the switch-lib documentation. Here you can find short refrences and examples on how to interact with the features of my datapack
 
 # 📈using the features
-  For performance reasons these features aren't enabled by default. You can enable them by running ``theblackswitch:<version>/<patch>/<feature>/enable`` or by running one of the functions added by this feature
+  For performance reasons these features aren't enabled by default. You can enable them by running ``#theblackswitch:<version>/<feature>/enable`` or by running one of the functions added by this feature
 
 # 📎Vscode snippets:
   I've added **vscode snippets** for almost **all** the **features** so you can for example, easily import a motion check predicate in your code.
@@ -17,10 +17,17 @@ Welcome to the switch-lib documentation. Here you can find short refrences and e
 
 # 📄documentation:
  - [Movement Predicates](https://github.com/TheBlackSwitch/switch-lib/wiki/movement-predicates)
+ - [Player ID System](https://github.com/TheBlackSwitch/switch-lib/wiki/player-id)
+ - [Scoreboard Slowtick](https://github.com/TheBlackSwitch/switch-lib/wiki/slow-tick)
+ - [Player Storage](https://github.com/TheBlackSwitch/switch-lib/wiki/player-storage)
+ - [Screen Overlay](https://github.com/TheBlackSwitch/switch-lib/wiki/overlay)
+ - [Movement Easing](https://github.com/TheBlackSwitch/switch-lib/wiki/easing)
+ - [Random Predicates](https://github.com/TheBlackSwitch/switch-lib/wiki/random-predicates)
+ - [Newtonian Sqrt Approximation](https://github.com/TheBlackSwitch/switch-lib/wiki/math#sqrt)
 
 # 🤝Contributing
 If you're missing some features or you just want to help improve this library, feel free to contribute as long as you follow our contribution guidelines:
- 1. A feature that includes tick functions should be disabled by default
+ 1. A feature that includes a tick function should be disabled by default and have an enable function
  2. Use [smithed's datapack conventions](https://docs.smithed.dev/conventions/index.html) (eg. namespacing)
  3. Follow the version resolution for maximum compatability
  4. Optimize as much as possible
@@ -28,6 +35,8 @@ If you're missing some features or you just want to help improve this library, f
  6. Seporate each feature in an organized folder structure
  7. Place your private functions in a ``z.private`` folder within your feature folder (the z is there to make the function appear at the bottom)
  8. Use function tags when needed instead of functions calling functions
+ 9. Tags should never override
+ 10. Document your feature
 
 # 👍Check my other stuff
 If you find this library useful, maby check out [my other projects](https://theblackswitch.com/) or give me a [small donation](buymeacoffee.com/theblackswitch)
