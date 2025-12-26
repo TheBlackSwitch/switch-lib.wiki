@@ -36,3 +36,7 @@ scoreboard players operation #search tbs.ID = @s tbs.ID
 tp @s @a[predicate=theblackswitch:v2.0/patch-0/player_id/matches_search
 ```
 
+# Enabling
+
+**This feature is enabled by default**
+
