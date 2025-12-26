@@ -27,6 +27,9 @@ Welcome to the switch-lib documentation. Here you can find short refrences and e
  - [Useful Tags](https://github.com/TheBlackSwitch/switch-lib/wiki/tags)
  - [Useful Scoreboards](https://github.com/TheBlackSwitch/switch-lib/wiki/scoreboards)
 
+# 🪲Debugging
+If you need some debug info, you can add the tag ``tbs.debug`` to yourself. This will log all debug to your chat once you've reloaded.
+
 # 🤝Contributing
 If you're missing some features or you just want to help improve this library, feel free to contribute as long as you follow our contribution guidelines:
  1. A feature that includes a tick function should be disabled by default and have an enable function
@@ -39,6 +42,9 @@ If you're missing some features or you just want to help improve this library, f
  8. Use function tags when needed instead of functions calling functions
  9. Tags should never override
  10. Tags should always have their values not required
+ 11. You can (but don't have to) add some debug logging messages. Here is an example ```mcfunction
+execute if score #tbs-v2.0.debug_enabled tbs-v2.0.server run tellraw @a[tag=tbs.debug] {"text":"Hello World"}
+```
  11. Document your feature
 
 # 👍Check my other stuff
