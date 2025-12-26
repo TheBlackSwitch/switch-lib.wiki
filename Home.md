@@ -30,6 +30,13 @@ Welcome to the switch-lib documentation. Here you can find short refrences and e
 # 🪲Debugging
 If you need some debug info, you can add the tag ``tbs.debug`` to yourself. This will log all debug to your chat once you've reloaded.
 
+When the datapack loads, it will check if there is a player online with said tag and set the ``#tbs-<version>.debug_enabled`` score for the objective ``#tbs-<version>.server_data`` to 1. That way we can optimize our debug checks to only a single score instead of a full on player selector. Here is an example of how debug may be written internally in the datapack:
+```mcfunction
+execute if score #tbs-v2.0.debug_enabled tbs-v2.0.server run tellraw @a[tag=tbs.debug] [{"text":"Hello World! Score value: "},{"score":{"name":"example","objective":"score"}}]
+
+# please note that the version numbers may be different
+```
+
 # 🤝Contributing
 If you're missing some features or you just want to help improve this library, feel free to contribute as long as you follow our contribution guidelines:
  1. A feature that includes a tick function should be disabled by default and have an enable function
@@ -42,9 +49,7 @@ If you're missing some features or you just want to help improve this library, f
  8. Use function tags when needed instead of functions calling functions
  9. Tags should never override
  10. Tags should always have their values not required
- 11. You can (but don't have to) add some debug logging messages. Here is an example ```mcfunction
-execute if score #tbs-v2.0.debug_enabled tbs-v2.0.server run tellraw @a[tag=tbs.debug] {"text":"Hello World"}
-```
+ 11. You can (but don't have to) add some debug logging messages. If you do so, please follow the conventions explained in the [debug section](Home#debugging)
  12. Document your feature
 
 # 👍Check my other stuff
