@@ -12,12 +12,12 @@ Movement predicates are useful to check which movement buttons the player is pre
 - sneak
 - sprint
 
-## Usage
+# Usage
 ```mcfunction
 execute if predicate theblackswitch:<version>/<patch>/movement/<movement_type>
 ```
 
-## Examples
+# Examples
 ```mcfunction
 # check if the player is pressing sprint
 execute if predicate theblackswitch:v2.0/patch-0/movement/sprint
