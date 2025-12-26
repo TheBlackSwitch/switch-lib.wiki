@@ -8,12 +8,12 @@ Welcome to the switch-lib documentation. Here you can find short refrences and e
   You'll find them in the ``.vscode`` folder in this repo. To apply them to your vscode workspace, make a ``.vscode`` folder in your **root workspace folder** and place the snippets file in there. Now you can use them just start typing the feature you want
 
 # 🏷️Versioning:
-  The datapack uses (semantic versioning)[https://semver.org/]: major.minor.patch:
+  The datapack uses [semantic versioning](https://semver.org): major.minor.patch:
   - The **major** increases for every complete **re-write** or **big changes** that require attention (this number makes you feel bad when it increases)
   - The **minor** increases for **breaking changes** that are not backwards compatable or **new features** (this number makes you feel excited when it increases)
   - The **patch** increases for **bug fixes** or **optimizations** that are backwards compatable (This number silently increases without you noticing)
 
-  When **multiple datapacks** include this library, they can all **depend** on **different versions** of the datapack or **start overriding** each other. To solve this this datapack uses a **custom version resolution** inspired on (lantern load's version resolution)[https://lanternmc.com/docs/05-00-version-resolution/] It first loads **loads** each **major.minor version seporately** without interference (even tags and scores have a different namespace). **Within** these **versions**, the datapack automatically **loads** the **latest patch** version it can find, this way it's as stable / optimized as it can without causing compatability issues.
+  When **multiple datapacks** include this library, they can all **depend** on **different versions** of the datapack or **start overriding** each other. To solve this this datapack uses a **custom version resolution** inspired on [lantern load's version resolution](https://lanternmc.com/docs/05-00-version-resolution) It first loads **loads** each **major.minor version seporately** without interference (even tags and scores have a different namespace). **Within** these **versions**, the datapack automatically **loads** the **latest patch** version it can find, this way it's as stable / optimized as it can without causing compatability issues.
 
 # 📄documentation:
  - [Movement Predicates](https://github.com/TheBlackSwitch/switch-lib/wiki/movement-predicates)
