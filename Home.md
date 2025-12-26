@@ -1,7 +1,7 @@
 Welcome to the switch-lib documentation. Here you can find short refrences and examples on how to interact with the features of my datapack
 
 # 📈using the features
-  For performance reasons these features aren't enabled by default. You can enable them by running ``#theblackswitch:<version>/<feature>/enable`` or by running one of the functions added by this feature
+  For performance reasons the features aren't enabled by default. You can enable them by running ``#theblackswitch:<version>/<feature>/enable`` or by running one of the functions added by this feature (if applicable)
 
 # 📎Vscode snippets:
   I've added **vscode snippets** for almost **all** the **features** so you can for example, easily import a motion check predicate in your code.
@@ -13,7 +13,7 @@ Welcome to the switch-lib documentation. Here you can find short refrences and e
   - The **minor** increases for **breaking changes** that are not backwards compatable or **new features** (this number makes you feel excited when it increases)
   - The **patch** increases for **bug fixes** or **optimizations** that are backwards compatable (This number silently increases without you noticing)
 
-  When **multiple datapacks** include this library, they can all **depend** on **different versions** of the datapack or **start overriding** each other. To solve this this datapack uses a **custom version resolution** inspired on [lantern load's version resolution](https://lanternmc.com/docs/05-00-version-resolution) It first loads **loads** each **major.minor version seporately** without interference (even tags and scores have a different namespace). **Within** these **versions**, the datapack automatically **loads** the **latest patch** version it can find, this way it's as stable / optimized as it can without causing compatability issues.
+  When **multiple datapacks** include this library, they can all **depend** on **different versions** of the datapack or **start overriding** each other. To solve this this datapack uses a **custom version resolution** inspired on [lantern load's version resolution](https://lanternmc.com/docs/05-00-version-resolution) It first loads **loads** each **major.minor version seporately** without interference (even internal tags and scores have a different namespace). **Within** these **versions**, the datapack automatically **loads** the **latest patch** version it can find, this way it's as stable / optimized as it can without causing compatability issues.
 
 # 📄documentation:
  - [Movement Predicates](https://github.com/TheBlackSwitch/switch-lib/wiki/movement-predicates)
@@ -26,6 +26,7 @@ Welcome to the switch-lib documentation. Here you can find short refrences and e
  - [Newtonian Sqrt Approximation](https://github.com/TheBlackSwitch/switch-lib/wiki/math#sqrt)
  - [Useful Tags](https://github.com/TheBlackSwitch/switch-lib/wiki/tags)
  - [Useful Scoreboards](https://github.com/TheBlackSwitch/switch-lib/wiki/scoreboards)
+ - [Useful Teams](https://github.com/TheBlackSwitch/switch-lib/wiki/teams)
 
 # 🪲Debugging
 If you need some debug info, you can add the tag ``tbs.debug`` to yourself. This will log all debug to your chat once you've reloaded.
@@ -38,7 +39,7 @@ execute if score #tbs-v2.0.debug_enabled tbs.server_data run tellraw @a[tag=tbs.
 ```
 
 # 🤝Contributing
-If you're missing some features or you just want to help improve this library, feel free to contribute as long as you follow our contribution guidelines:
+If you're missing some features or you just want to help improve this library, feel free to contribute as long as you follow the contribution guidelines:
  1. A feature that includes a tick function should be disabled by default and have an enable function
  2. Use [smithed's datapack conventions](https://docs.smithed.dev/conventions/index.html) (eg. namespacing)
  3. Follow the version resolution for maximum compatability
@@ -50,7 +51,9 @@ If you're missing some features or you just want to help improve this library, f
  9. Tags should never override
  10. Tags should always have their values not required
  11. You can (but don't have to) add some debug logging messages. If you do so, please follow the conventions explained in the [debug section](Home#debugging)
- 12. Document your feature
+ 12. Document your feature please :)
+
+Anyways thank you for willing to contribute!
 
 # 👍Check my other stuff
 If you find this library useful, maby check out [my other projects](https://theblackswitch.com/) or give me a [small donation](https://buymeacoffee.com/theblackswitch)
