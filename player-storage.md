@@ -57,7 +57,7 @@ function #theblackswitch:<version>/player_storage/set_from
 # store the offhand slot in the storage
 execute store result storage example:temp player_storage.player_id int 1 run scoreboard players get @s tbs.ID
 data modify storage example:temp player_storage merge value {"path":"slots.offhand","source":"entity @s equipment.offhand"}
-function theblackswitch:v2.0/player_storage/set_from with storage example:temp player_storage
+function #theblackswitch:v2.0/player_storage/set_from with storage example:temp player_storage
 
 # insert a new item
 item replace entity @s weapon.offhand with minecraft:stone
@@ -69,7 +69,7 @@ summon chest_minecart ~ ~ ~ {Tags:[temp_minecart]}
 # insert the item into the minecart
 execute store result storage example:temp player_storage.player_id int 1 run scoreboard players get @s tbs.ID
 data modify storage example:temp player_storage merge value {"path":"slots.offhand","result":"entity @e[type=chest_minecart,tag=temp_minecart,limit=1] Items[0]"}
-function theblackswitch:v2.0/player_storage/insert with storage example:temp player_storage
+function #theblackswitch:v2.0/player_storage/insert with storage example:temp player_storage
 
 # copy the item from the minecart to the player (since we can't modify player data) and kill the minecart
 item replace entity @s weapon.offhand from entity @e[type=chest_minecart,tag=temp_minecart,limit=1] container.0
