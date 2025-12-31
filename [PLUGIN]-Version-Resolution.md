@@ -1,0 +1,43 @@
+This project uses a custom written plugin applied to beet's pipeline in order to make developing easier and cleaner. This python plugin is specially designed to solve version resolution for the library without the developer having to create versioned folders or add version numbers to refrences. This plugin will do all of this automatically under the hood and has a couple of features. A simple version number in beet's config controls all the names of these folders and refrences when updating, so we can focus our time on updating features instead of updating version numbers.
+
+# 📄Automatic File Versioning
+When multiple instances of the datapack loads, it's possible for versions to start overriding files from eachother. To solve this, we put all files in a folder containing the version, so ``theblackswitch:v2.0/patch-0/tick`` instead of ``theblackswitch:tick``. This can become tedious and confusing very quickly. 
+
+This plugin solves the issue by doing it for you! Each file in your main namespace folder (indicated by the id field in your beet config file) will get moved to a version folder. This folder is determined by the semantic version number written in the beet.json or beet.yml config. 
+
+Sometimes you do not want to resolve a file to a versioned folder. This can be done by adding ``@noresolve`` in any function file or by adding ``"resolve":false`` to any json file.
+
+# ⛓️Automatic Refrence Versioning
+A problem with moving files around is that now any refrence will become invalid.
+
+To solve this, the plugin automatically resolves these refrences too! It even checks if the file should actually be resolved and resolves it accordingly.
+
+Now let's say you want to force a refrence to stay as-is, this is also possible, just add ``$@$`` after the namespace. For example:
+```mcfunction
+execute if function theblackswitch:a_very_special/refrence
+execute if function theblackswitch$@$:do_not_resolve_this/refrence
+```
+may become (depending on the version number)
+```mcfunction
+execute if function theblackswitch:v2.0/patch-0/a_very_special/refrence
+execute if function theblackswitch:do_not_resolve_this/refrence
+```
+
+# ✅Function Version Check
+When having multiple library instances, it's best to check in every function if it's part of the latest patch. That way we always load the latest bug fixes possible whilst maintaining maximal compatability. 
+
+Because you should normally do this in every function, this plugin always adds this automatically at the top of the function. Sometimes there are cases where you want to be sure to reset something from an older version (like for example a tick schedule) this can be done by delaying the version check of a function. To do this insert ``@resolve-here`` in your function. The function will be version checked at this position, meaning everything before this attribute will always run even if the function is a later patch-version.
+
+Here is an example: 
+```mcfunction
+# if the tick function is still running, reset it and evaluate if this is still the latest version
+schedule clear theblackswitch:tick
+
+@resolve # resolve the function's version here (instead of standard at the top) everything after this runs only for the newest instance
+```
+
+# 🏷️Version aliases
+Let's say you want to index a tag or objective with the version number. Hardcoding this in and changing this every update is lame so I added version aliases.
+- ``$version$``: will get replaced with the current ``v(major).(minor)`` version (which increases bewtween breaking changes)
+- ``$patch$``: will get replaced with the current ``patch-(patch_nbr)`` version (which increases between compatable fixes)
+- ``$patch-number$: will get replaced with the current patch number
