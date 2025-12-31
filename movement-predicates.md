@@ -20,10 +20,10 @@ execute if function #theblackswitch:<version>/movement/<movement_type>
 # Examples
 ```mcfunction
 # check if the player is pressing sprint
-execute if predicate theblackswitch:v2.0/patch-0/movement/sprint
+execute if function #theblackswitch:v2.0/movement/sprint
 
 # check if the player isn't pressing any move buttons
-execute if predicate theblackswitch:v2.0/patch-0/movement/none
+execute if predicate #theblackswitch:v2.0/movement/none
 
 # please note that your versions may be different
 ```
