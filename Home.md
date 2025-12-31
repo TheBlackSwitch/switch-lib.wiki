@@ -30,7 +30,7 @@ Welcome to the switch-lib documentation. Here you can find short refrences and e
 # 🪲Debugging
 If you need some debug info, you can add the tag ``tbs.debug`` to yourself. This will log all debug to your chat once you've reloaded.
 
-When the datapack loads, it will check if there is a player online with said tag and set the ``#tbs-<version>.debug_enabled`` score for the objective ``#tbs.server_data`` to 1. That way we can optimize our debug checks to only a single score instead of a full on player selector.
+When the datapack loads, it will check if there is a player online with said tag and set the ``#tbs-<version>.debug_enabled`` score for the objective ``#tbs.server_data`` to 1. That way we can optimize our debug checks to only a single score instead of a full on player selector when we're not using debug features.
 
 # 🤝Contributing
 If you're missing some features or you just want to help improve this library, feel free to contribute!
