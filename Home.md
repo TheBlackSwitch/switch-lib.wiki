@@ -30,15 +30,18 @@ Welcome to the switch-lib documentation. Here you can find short refrences and e
 # 🪲Debugging
 If you need some debug info, you can add the tag ``tbs.debug`` to yourself. This will log all debug to your chat once you've reloaded.
 
-When the datapack loads, it will check if there is a player online with said tag and set the ``#tbs-<version>.debug_enabled`` score for the objective ``#tbs-<version>.server_data`` to 1. That way we can optimize our debug checks to only a single score instead of a full on player selector. Here is an example of how debug may be written internally in the datapack:
-```mcfunction
-execute if score #tbs-v2.0.debug_enabled tbs.server_data run tellraw @a[tag=tbs.debug] [{"text":"Hello World! Score value: "},{"score":{"name":"example","objective":"score"}}]
-
-# please note that the version numbers may be different
-```
+When the datapack loads, it will check if there is a player online with said tag and set the ``#tbs-<version>.debug_enabled`` score for the objective ``#tbs.server_data`` to 1. That way we can optimize our debug checks to only a single score instead of a full on player selector.
 
 # 🤝Contributing
-If you're missing some features or you just want to help improve this library, feel free to contribute as long as you follow the contribution guidelines:
+If you're missing some features or you just want to help improve this library, feel free to contribute!
+
+## precompiling
+This library is written using the pre-compiler [beet](https://github.com/mcbeet/beet) together with it's extensions bolt and mecha. This allows for faster and more reliable coding whilst keeping everything clean and optimized. 
+
+To adress the versioning issues, I've written a beet plugin that automatically applies version resolution to the code. For documentation about this plugin, you can take a look [here](version-resolution-plugin)
+
+## Guidelines
+you should follow these guidelines as mutch as possible
  1. A feature that includes a tick function should be disabled by default and have an enable function
  2. Use [smithed's datapack conventions](https://docs.smithed.dev/conventions/index.html) (eg. namespacing)
  3. Follow the version resolution for maximum compatability
@@ -48,8 +51,21 @@ If you're missing some features or you just want to help improve this library, f
  8. Use function tags as an interface for the user, this will also be needed for valid version resolution
  9. Tags should never override
  10. Tags should always have their values not required
- 11. You can (but don't have to) add some debug logging messages. If you do so, please follow the conventions explained in the [debug section](Home#debugging)
+ 11. You can (but don't have to) add some debug logging messages. If you do so, please follow the conventions explained in the [debug section](Home#writing-debug)
  12. Document your feature please :)
+
+## writing debug
+Sometimes you want to add some debugging messages that your users can enable. To use the same system as explained in the [debug section](Home#debugging)
+you just have to check for the score ``#tbs-v2.0.debug_enabled tbs.server_data``. This can get clunky very fast so I wrote another small plugin that makes this cleaner. To use it simply write
+```
+@debug >> <any_text_component>
+```
+
+this will for example look like:
+```
+@debug >> [{"text":"Scoreboard changed to value: "},{"score":{"name":"@s", "objective":"example_score"}}]
+```
+
 
 Anyways thank you for willing to contribute!
 
