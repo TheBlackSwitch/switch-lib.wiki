@@ -38,7 +38,7 @@ If you're missing some features or you just want to help improve this library, f
 ## Precompiling
 This library is written using the pre-compiler [beet](https://github.com/mcbeet/beet) together with it's extensions bolt and mecha. This allows for faster and more reliable coding whilst keeping everything clean and optimized. 
 
-To adress the versioning issues, I've written a beet plugin that automatically applies version resolution to the code. For documentation about this plugin, you can take a look [here](version-resolution-plugin)
+To adress the versioning issues, I've written a beet plugin that automatically applies version resolution to the code. For documentation about this plugin, you can take a look [here](%5BPLUGIN%5D-Version-Resolution)
 
 ## Guidelines
 you should follow these guidelines as mutch as possible
