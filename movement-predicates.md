@@ -1,4 +1,4 @@
-Movement predicates are useful to check which movement buttons the player is pressing. Currently available movement_types are:
+Movement checks are useful to check which movement buttons the player is pressing. Currently available movement_types are:
 - backward_left
 - backward_right
 - backward
@@ -14,7 +14,7 @@ Movement predicates are useful to check which movement buttons the player is pre
 
 # Usage
 ```mcfunction
-execute if predicate theblackswitch:<version>/<patch>/movement/<movement_type>
+execute if function #theblackswitch:<version>/movement/<movement_type>
 ```
 
 # Examples
