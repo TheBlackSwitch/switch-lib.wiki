@@ -35,7 +35,7 @@ When the datapack loads, it will check if there is a player online with said tag
 # 🤝Contributing
 If you're missing some features or you just want to help improve this library, feel free to contribute!
 
-## precompiling
+## Precompiling
 This library is written using the pre-compiler [beet](https://github.com/mcbeet/beet) together with it's extensions bolt and mecha. This allows for faster and more reliable coding whilst keeping everything clean and optimized. 
 
 To adress the versioning issues, I've written a beet plugin that automatically applies version resolution to the code. For documentation about this plugin, you can take a look [here](version-resolution-plugin)
@@ -54,7 +54,7 @@ you should follow these guidelines as mutch as possible
  11. You can (but don't have to) add some debug logging messages. If you do so, please follow the conventions explained in the [debug section](Home#writing-debug)
  12. Document your feature please :)
 
-## writing debug
+## Writing Debug
 Sometimes you want to add some debugging messages that your users can enable. To use the same system as explained in the [debug section](Home#debugging)
 you just have to check for the score ``#tbs-v2.0.debug_enabled tbs.server_data``. This can get clunky very fast so I wrote another small plugin that makes this cleaner. To use it simply write
 ```
