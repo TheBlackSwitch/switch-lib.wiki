@@ -3,7 +3,7 @@ This project uses a custom written plugin applied to beet's pipeline in order to
 # 📄Automatic File Versioning
 When multiple instances of the datapack loads, it's possible for versions to start overriding files from eachother. To solve this, we put all files in a folder containing the version, so ``theblackswitch:v2.0/patch-0/tick`` instead of ``theblackswitch:tick``. This can become tedious and confusing very quickly. 
 
-This plugin solves the issue by doing it for you! Each file in your main namespace folder (indicated by the id field in your beet config file) will get moved to a version folder. This folder is determined by the semantic version number written in the beet.json or beet.yml config. 
+This plugin solves the issue by doing it for you! Each file in your main namespace folder (indicated by the id field in your beet config file) will get moved to a version folder. This folder is determined by the semantic version number written in the beet.json or beet.yml config. Do note however that tags will only be moved to a major.minor folder and will not contain the patch whilst other files will also be moved to a patch sub-folder.
 
 Sometimes you do not want to resolve a file to a versioned folder. This can be done by adding ``@noresolve`` in any function file or by adding ``"resolve":false`` to any json file.
 
