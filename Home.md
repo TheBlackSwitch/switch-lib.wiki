@@ -53,6 +53,7 @@ you should follow these guidelines as mutch as possible
  10. Tags should always have their values not required
  11. You can (but don't have to) add some debug logging messages. If you do so, please follow the conventions explained in the [debug section](Home#writing-debug)
  12. Document your feature please :)
+ 13. Create vscode snippets for each feature
 
 ## Writing Debug
 Sometimes you want to add some debugging messages that your users can enable. To use the same system as explained in the [debug section](Home#debugging)
