@@ -1,4 +1,6 @@
-A slowtick scoreboard is a scoreboard that loops every *n* ticks. This is useful for running commands only every so often or randomizing particle/playsound command execution. (I'm aware that schedules are more optimized but I prefer this method and it's not that significant). There are also scoreboards that get assigned a random value between 0 and *n*. This is useful for randomizing the execution whilst still keeping an average execution time of **n**
+**Available since version 2.0**
+
+A slowtick scoreboard is a scoreboard that loops every *n* ticks. This is useful for running commands only every so often or randomizing particle/playsound command execution. (I'm aware that schedules are more optimized but I prefer this method because it's more readable and the impact isn't that significant). There are also scoreboards that get assigned a random value between 0 and *n*. This is useful for randomizing the execution whilst still keeping an average execution time of **n**
 
 # Usage
 The scoreboards use an objective called ``tbs.slow_tick``, currently available slow_ticks are: 
