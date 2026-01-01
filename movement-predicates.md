@@ -1,3 +1,5 @@
+**Available since version 2.0**
+
 Movement checks are useful to check which movement buttons the player is pressing. Currently available movement_types are:
 - backward_left
 - backward_right
