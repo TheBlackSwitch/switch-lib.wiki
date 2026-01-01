@@ -23,18 +23,20 @@ execute if function theblackswitch:v2.0/patch-0/a_very_special/refrence
 execute if function theblackswitch:do_not_resolve_this/refrence
 ```
 
-# ✅Function Version Check
-When having multiple library instances, it's best to check in every function if it's part of the latest patch. That way we always load the latest bug fixes possible whilst maintaining maximal compatability. 
+# ✅Function Version Verification
+When having multiple library instances, it's best to check in every function, if it's part of the latest patch. That way we always load the latest bug fixes possible whilst maintaining maximum compatability. 
 
-Because you should normally do this in every function, this plugin always adds this automatically at the top of the function. Sometimes there are cases where you want to be sure to reset something from an older version (like for example a tick schedule) this can be done by delaying the version check of a function. To do this insert ``@resolve-here`` in your function. The function will be version checked at this position, meaning everything before this attribute will always run even if the function is a later patch-version.
+Because you should normally do this in every function, this plugin always adds this automatically at the top of the function. Sometimes there are cases where you want to be sure to reset something from an older version (like for example a tick schedule) this can be done by delaying the version verification of a function. To do this insert ``@verify`` in your function. The function will be version checked at this position, meaning everything before this attribute will always run even if the function is an older patch.
 
 Here is an example: 
 ```mcfunction
 # if the tick function is still running, reset it and evaluate if this is still the latest version
 schedule clear theblackswitch:tick
 
-@resolve # resolve the function's version here (instead of standard at the top) everything after this runs only for the newest instance
+@verify # verify the function's version here (instead of standard at the top) everything after this runs only for the newest instance
 ```
+
+In some cases you do not want to verify the function's version at all. For example in the ``check_patch`` function itself because this will create an infinite loop. To solve this problem you can add ``@noverify``anywhere in the function.
 
 # 🏷️Version aliases
 Let's say you want to index a tag or objective with the version number. Hardcoding this in and changing this every update is lame so I added version aliases.
