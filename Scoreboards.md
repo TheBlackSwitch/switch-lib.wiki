@@ -1,4 +1,6 @@
-There are some useful scoreboard objectives available. 
+**Available since version 2.0**
+
+The library also includes some useful scoreboard objectives.
 
 # Usage
 
