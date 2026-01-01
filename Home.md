@@ -18,16 +18,16 @@ Welcome to the switch-lib documentation. Here you can find short refrences and e
   When **multiple datapacks** include this library, they can all **depend** on **different versions** of the datapack or **start overriding** each other. To solve this, the datapack uses a **custom version resolution** inspired on [lantern load's version resolution](https://lanternmc.com/docs/05-00-version-resolution) It first **loads** each **major.minor version seporately** without interference (even internal tags and scores have a different namespace). **Within** these **versions**, the datapack automatically **loads** the **latest patch** version it can find, this way it's as stable/optimized as it can without causing compatability issues.
 
 # 📄documentation:
- - [Movement Predicates](https://github.com/TheBlackSwitch/switch-lib/wiki/movement-predicates)
- - [Player ID System](https://github.com/TheBlackSwitch/switch-lib/wiki/player-id)
- - [Scoreboard Slowtick](https://github.com/TheBlackSwitch/switch-lib/wiki/slow-tick)
- - [Player Storage](https://github.com/TheBlackSwitch/switch-lib/wiki/player-storage)
- - [Screen Overlay](https://github.com/TheBlackSwitch/switch-lib/wiki/overlay)
- - [Movement Easing](https://github.com/TheBlackSwitch/switch-lib/wiki/easing)
- - [Random Predicates](https://github.com/TheBlackSwitch/switch-lib/wiki/random-predicates)
- - [Newtonian Sqrt Approximation](https://github.com/TheBlackSwitch/switch-lib/wiki/math#sqrt)
- - [Useful Tags](https://github.com/TheBlackSwitch/switch-lib/wiki/tags)
- - [Useful Scoreboards](https://github.com/TheBlackSwitch/switch-lib/wiki/scoreboards)
+ - [Movement Predicates](Movement-Predicates)
+ - [Player ID System](Player-ID)
+ - [Scoreboard Slowtick](Slow-Tick)
+ - [Player Storage](Player-Storage)
+ - [Screen Overlay](Overlay)
+ - [Movement Easing](Easing)
+ - [Random Predicates](Random-Predicates)
+ - [Newtonian Sqrt Approximation](Math#sqrt)
+ - [Useful Tags](Tags)
+ - [Useful Scoreboards](Scoreboards)
 
 # 🪲Debugging
 If you need some debug info, you can add the tag ``tbs.debug`` to yourself. This will log all debug to your chat once you've reloaded.
