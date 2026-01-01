@@ -53,6 +53,26 @@ function #theblackswitch:<version>/player_storage/set_from
 - <ins>path</ins>: the path to read from
 - <ins>source</ins>: the source to grab the data from (eg: ``entity @s example.path``)
 
+## Append/prepend value
+Append/prepend a certain value to the player's storage. The arguments get passed as a macro (since we aready need one)
+```mcfunction
+function #theblackswitch:<version>/player_storage/<append|prepend>_value
+```
+**Arguments:**
+- <ins>player_id</ins>: the id of the player you want to read from
+- <ins>path</ins>: the path to write to
+- <ins>value</ins>: the value to write
+
+## Append/Prepend from
+Get data from a source and append/prepend it to the player's storage. The arguments get passed as a macro (since we aready need one)
+```mcfunction
+function #theblackswitch:<version>/player_storage/<append|prepend>_from
+```
+**Arguments:**
+- <ins>player_id</ins>: the id of the player you want to read from
+- <ins>path</ins>: the path to read from
+- <ins>source</ins>: the source to grab the data from (eg: ``entity @s example.path``)
+
 # Examples
 
 ```mcfunction
