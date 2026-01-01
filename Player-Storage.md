@@ -1,4 +1,4 @@
-A player storage is useful for storing player specific data that isn't just a number. This uses the player ID as an index in a storage list to store player specific data. Please read [player_id system](https://github.com/TheBlackSwitch/switch-lib/wiki/player-id) first
+A player storage is useful for storing player specific data that isn't just a number. This uses the player ID as an index in a storage list to store player specific data. If you don't know what a player ID is, please read [player_id system](https://github.com/TheBlackSwitch/switch-lib/wiki/player-id) first.
 
 # Usage
 
