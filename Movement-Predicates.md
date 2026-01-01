@@ -16,16 +16,16 @@ Movement checks are useful to check which movement buttons the player is pressin
 
 # Usage
 ```mcfunction
-execute if function #theblackswitch:<version>/movement/<movement_type>
+execute if predicate #theblackswitch:<version>/<patch>/movement_check/<movement_type>
 ```
 
 # Examples
 ```mcfunction
 # check if the player is pressing sprint
-execute if function #theblackswitch:v2.0/movement/sprint
+execute if predicate #theblackswitch:v2.0/patch-0/movement/sprint
 
 # check if the player isn't pressing any move buttons
-execute if function #theblackswitch:v2.0/movement/none
+execute if predicate #theblackswitch:v2.0/patch-0/movement/none
 
 # please note that your versions may be different
 ```
