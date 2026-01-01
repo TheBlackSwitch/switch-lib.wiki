@@ -1,12 +1,14 @@
-The player ID system is useful for linking entities with a player. Each player will be assigned a unique player id when they join.
+**Available since version 2.0**
+
+The player ID system is useful for linking entities with a player. Each player will be assigned a unique player id when they join. That way you can give entities you want to link the same ID as their linked player.
 
 # Usage
 
 Each player has a unique ID stored in the scoreboard ``tbs.ID``.
 
-You can check if a player's ID score matches the score of a fake player called ``#search`` using a predicate:
+To check if a player's ID matches the ID of a fake player, called ``#search`` you can use the following predicate:
 ```mcfunction
-execute if predicate theblackswitch:<version>/<patch>/player_id/matches_search run ...
+execute if predicate theblackswitch:<version>/<patch>/player_id/match_search run ...
 ```
 
 # Examples
@@ -15,7 +17,7 @@ execute if predicate theblackswitch:<version>/<patch>/player_id/matches_search r
 **damage_by_player.mcfunction** (runs as the attacking player at their location):
 ```mcfunction
 scoreboard players operation #search tbs.ID = @s tbs.ID
-$execute as @e[distance=..5] run damage @s $(10) minecraft:player_attack by @a[predicate=theblackswitch:v2.0/patch-0/player_id/matches_search,limit=1]
+$execute as @e[distance=..5] run damage @s $(damage) minecraft:player_attack by @a[predicate=theblackswitch:v2.0/patch-0/player_id/match_search,limit=1]
 ```
 
 ## teleport an item display to a player
@@ -33,7 +35,7 @@ tag @e[type=item_display,tag=special_display,tag=INIT] remove INIT
 ```mcfunction
 scoreboard players operation #search tbs.ID = @s tbs.ID
 
-tp @s @a[predicate=theblackswitch:v2.0/patch-0/player_id/matches_search
+tp @s @a[predicate=theblackswitch:v2.0/patch-0/player_id/match_search]
 ```
 
 # Enabling
