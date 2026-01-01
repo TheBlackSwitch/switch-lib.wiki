@@ -1,4 +1,6 @@
-Welcome to the switch-lib documentation. Here you can find short refrences and examples on how to interact with the features of my datapack or information on the workflow and design of this library
+Welcome to the switch-lib documentation. Here you can find short refrences and examples on how to interact with the features of my datapack or information on the workflow and design of this library.
+
+**in this guide, everything between <> needs to be replaced**
 
 # 📈using the features
   For performance reasons not all features (especially ticking ones) are enabled by default. You can enable them by running ``#theblackswitch:<version>/<feature>/enable`` or by running one of the functions added by this feature (if applicable)
