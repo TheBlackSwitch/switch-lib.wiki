@@ -61,18 +61,7 @@ you should follow these guidelines as mutch as possible
 
 ## Writing Debug
 Sometimes you want to add some debugging messages that your users can enable. To use the same system as explained in the [debug section](Home#debugging)
-you just have to check for the score ``#tbs-v2.0.debug_enabled tbs.server_data``. This can get clunky very fast so I wrote another small plugin that makes this cleaner. To use it simply write
-```
-@debug >> <any_text_component>
-```
-
-this will for example look like:
-```
-@debug >> [{"text":"Scoreboard changed to value: "},{"score":{"name":"@s", "objective":"example_score"}}]
-```
-
-
-Anyways thank you for willing to contribute!
+you just have to check for the score ``#tbs-v2.0.debug_enabled tbs.server_data``. This can get clunky very fast so I wrote another small plugin that makes this cleaner. You can find the documentation [here]()
 
 # 👍Check my other stuff
 If you find this library useful, maby check out [my other projects](https://theblackswitch.com/) or give me a [small donation](https://buymeacoffee.com/theblackswitch)
