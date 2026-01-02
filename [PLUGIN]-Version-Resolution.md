@@ -26,7 +26,12 @@ execute if function theblackswitch:do_not_resolve_this/refrence
 # ✅Function Version Verification
 When having multiple library instances, it's best to check in every function, if it's part of the latest patch. That way we always load the latest bug fixes possible whilst maintaining maximum compatability. 
 
-Because you should normally do this in every function, this plugin always adds this automatically at the top of the function. Sometimes there are cases where you want to be sure to reset something from an older version (like for example a tick schedule) this can be done by delaying the version verification of a function. To do this insert ``@verify`` in your function. The function will be version checked at this position, meaning everything before this attribute will always run even if the function is an older patch.
+Because you should normally do this in most functions, this plugin always adds this automatically at the top of the function. The exact command can be configured in your beet config file under the following path:<br><br>
+<img src="https://theblackswitch.com/assets/images/file_structure/json_object.png" style="image-rendering: pixelated"> meta<br>
+┗ <img src="https://theblackswitch.com/assets/images/file_structure/json_list.png" style="image-rendering: pixelated"> **version_control**<br>
+&emsp;┗ <img src="https://theblackswitch.com/assets/images/file_structure/json_string.png" style="image-rendering: pixelated"> **function_version_check**: the command to check if the function is in the latest version.<br>
+
+Sometimes there are cases where you want to be sure to reset something from an older version (like for example a tick schedule) this can be done by delaying the version verification of a function. To do this insert ``@verify`` in your function. The function will be version checked at this position, meaning everything before this attribute will always run even if the function is an older patch.
 
 Here is an example: 
 ```mcfunction
@@ -42,4 +47,4 @@ In some cases you do not want to verify the function's version at all. For examp
 Let's say you want to index a tag or objective with the version number. Hardcoding this in and changing this every update is lame so I added version aliases.
 - ``$version$``: will get replaced with the current ``v(major).(minor)`` version (which increases bewtween breaking changes)
 - ``$patch$``: will get replaced with the current ``patch-(patch_nbr)`` version (which increases between compatable fixes)
-- ``$patch-number$: will get replaced with the current patch number
+- ``$patch-number$``: will get replaced with the current patch number
