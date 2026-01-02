@@ -23,13 +23,18 @@ execute if function theblackswitch:v2.0/patch-0/a_very_special/refrence
 execute if function theblackswitch:do_not_resolve_this/refrence
 ```
 
-# ✅Function Version Verification
-When having multiple library instances, it's best to check in every function, if it's part of the latest patch. That way we always load the latest bug fixes possible whilst maintaining maximum compatability. 
+# ✅Function and Advancement Version Verification
+When having multiple library instances, it's best to check in every function and advancement, if it's part of the latest patch. That way we always load the latest bug fixes possible whilst maintaining maximum compatability. 
 
-Because you should normally do this in most functions, this plugin always adds this automatically at the top of the function. The exact command can be configured in your beet config file under the following path:<br><br>
-<img src="https://theblackswitch.com/assets/images/file_structure/json_object.png" style="image-rendering: pixelated"> meta<br>
-┗ <img src="https://theblackswitch.com/assets/images/file_structure/json_list.png" style="image-rendering: pixelated"> **version_control**<br>
-&emsp;┗ <img src="https://theblackswitch.com/assets/images/file_structure/json_string.png" style="image-rendering: pixelated"> **function_version_check**: the command to check if the function is in the latest version.<br>
+Because you should normally do this in most functions, this plugin always adds this automatically at the top of the function or as a condition in advancements. The exact command or condition can be configured in your beet config file under the following path:<br><br>
+<img src="https://theblackswitch.com/assets/images/file_structure/json_object.png" style="image-rendering: pixelated"> **meta**<br>
+┗ <img src="https://theblackswitch.com/assets/images/file_structure/json_object.png" style="image-rendering: pixelated"> **version_control**<br>
+&emsp;┗ <img src="https://theblackswitch.com/assets/images/file_structure/json_object.png" style="image-rendering: pixelated"> **veryfy_version**<br>
+&emsp;&emsp;┣ <img src="https://theblackswitch.com/assets/images/file_structure/json_string.png" style="image-rendering: pixelated"> **function**: the command used to check the version in a function<br>
+&emsp;&emsp;┗ <img src="https://theblackswitch.com/assets/images/file_structure/json_string.png" style="image-rendering: pixelated"> **advancement**: settings for version check in advancements<br>
+&emsp;&emsp;&emsp;┣ <img src="https://theblackswitch.com/assets/images/file_structure/json_string.png" style="image-rendering: pixelated"> **score_holder**: the score holder that should contain the version<br>
+&emsp;&emsp;&emsp;┣ <img src="https://theblackswitch.com/assets/images/file_structure/json_string.png" style="image-rendering: pixelated"> **objective**: the scoreboard objective<br>
+&emsp;&emsp;&emsp;┗ <img src="https://theblackswitch.com/assets/images/file_structure/json_bool.png" style="image-rendering: pixelated"> **enabled**: if version check in advancements should be enabled<br>
 
 Sometimes there are cases where you want to be sure to reset something from an older version (like for example a tick schedule) this can be done by delaying the version verification of a function. To do this insert ``@verify`` in your function. The function will be version checked at this position, meaning everything before this attribute will always run even if the function is an older patch.
 
@@ -41,7 +46,7 @@ schedule clear theblackswitch:tick
 @verify # verify the function's version here (instead of standard at the top) everything after this runs only for the newest instance
 ```
 
-In some cases you do not want to verify the function's version at all. For example in the ``check_patch`` function itself because this will create an infinite loop. To solve this problem you can add ``@noverify``anywhere in the function.
+In some cases you do not want to verify the function or advancement version at all. For example in the ``check_patch`` function itself because this will create an infinite loop. To solve this problem you can add ``@noverify``anywhere in the function or add ``"verify": false`` to any advancement in the root object
 
 # 🏷️Version aliases
 Let's say you want to index a tag or objective with the version number. Hardcoding this in and changing this every update is lame so I added version aliases.
