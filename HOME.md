@@ -28,7 +28,7 @@ Due to each file being moved to a versioned folder the location of each file wil
  - [Movement Easing](Easing)
  - [Random Predicates](Random-Predicates)
  - [Newtonian Sqrt Approximation](Math#sqrt)
- - [Clear Item Custom Data](Math#clear-item-custom-data)
+ - [Clear Item Custom Data](clear-item-custom-data)
  - [Useful Tags](Tags)
  - [Useful Scoreboards](Scoreboards)
 
