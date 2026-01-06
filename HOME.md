@@ -28,6 +28,7 @@ Due to each file being moved to a versioned folder the location of each file wil
  - [Movement Easing](Easing)
  - [Random Predicates](Random-Predicates)
  - [Newtonian Sqrt Approximation](Math#sqrt)
+ - [Clear Item Custom Data](Math#clear-item-custom-data)
  - [Useful Tags](Tags)
  - [Useful Scoreboards](Scoreboards)
 
@@ -61,7 +62,7 @@ you should follow these guidelines as mutch as possible
 
 ## Writing Debug
 Sometimes you want to add some debugging messages that your users can enable. To use the same system as explained in the [debug section](Home#debugging)
-you just have to check for the score ``#tbs-v2.0.debug_enabled tbs.server_data``. This can get clunky very fast so I wrote another small plugin that makes this cleaner. You can find the documentation [here]()
+you just have to check for the score ``#tbs-v2.0.debug_enabled tbs.server_data``. This can get clunky very fast so I wrote another small plugin that makes this cleaner. You can find the documentation [here](%5BPLUGIN%5D-debug-lines)
 
 # 👍Check my other stuff
 If you find this library useful, maby check out [my other projects](https://theblackswitch.com/) or give me a [small donation](https://buymeacoffee.com/theblackswitch)
