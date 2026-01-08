@@ -78,4 +78,37 @@ function #theblackswitch:v2.0/overlay/remove
 
 ## A cool message toast animation
 **message_toast/animation.mcfunction** (runs as the player receiving the message)
+```mcfunction
+# Init the animation
+execute unless score @s toast.frame matches 0.. run scoreboard players set @s toast.frame 0
+
+# Create a new overlay
+execute if score @s toast.frame matches 0 run data merge storage theblackswitch:overlay {"id":"example:message","texture":"example:item/overlay/message_toast/frame_0","priority":"notification"}
+execute if score @s toast.frame matches 0 run function #theblackswitch:v2.0/overlay/add
+
+# All the frames of the animation [also if your datapack looks a lot like these repetetive commands, I recommend checking out beet (https://mcbeet.dev) ;)]
+execute if score @s toast.frame matches 1 run data merge storage theblackswitch:overlay {"texture":"example:item/overlay/message_toast/frame_1","id":"example:message"}
+execute if score @s toast.frame matches 2 run data merge storage theblackswitch:overlay {"texture":"example:item/overlay/message_toast/frame_2","id":"example:message"}
+execute if score @s toast.frame matches 3 run data merge storage theblackswitch:overlay {"texture":"example:item/overlay/message_toast/frame_3","id":"example:message"}
+execute if score @s toast.frame matches 4 run data merge storage theblackswitch:overlay {"texture":"example:item/overlay/message_toast/frame_4","id":"example:message"}
+execute if score @s toast.frame matches 5 run data merge storage theblackswitch:overlay {"texture":"example:item/overlay/message_toast/frame_5","id":"example:message"}
+execute if score @s toast.frame matches 6 run data merge storage theblackswitch:overlay {"texture":"example:item/overlay/message_toast/frame_6","id":"example:message"}
+execute if score @s toast.frame matches 7 run data merge storage theblackswitch:overlay {"texture":"example:item/overlay/message_toast/frame_7","id":"example:message"}
+execute if score @s toast.frame matches 8 run data merge storage theblackswitch:overlay {"texture":"example:item/overlay/message_toast/frame_8","id":"example:message"}
+execute if score @s toast.frame matches 9 run data merge storage theblackswitch:overlay {"texture":"example:item/overlay/message_toast/frame_9","id":"example:message"}
+execute if score @s toast.frame matches 10 run data merge storage theblackswitch:overlay {"texture":"example:item/overlay/message_toast/frame_10","id":"example:message"}
+execute if score @s toast.frame matches 1..10 run function #theblackswitch:v2.0/overlay/modify
+
+# remove the overlay when we're done
+execute if score @s toast.frame matches 11 run data merge storage theblackswitch:overlay {"id":"example:message"}
+execute if score @s toast.frame matches 11 run function #theblackswitch:v2.0/overlay/remove
+
+scoreboard players add @s toast.frame 1
 ```
+
+# Enabling
+This feature needs to be enabled using
+```mcfunction
+function #theblackswitch:v2.0/overlay/enable
+```
+This feature doesn't use a ticking function, however, it does run when the player changes it's inventory and thus, can create some overhead.
