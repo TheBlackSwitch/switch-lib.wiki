@@ -46,7 +46,7 @@ This library is written using the pre-compiler [beet](https://github.com/mcbeet/
 To adress the versioning issues, I've written a beet plugin that automatically applies version resolution to the code. For documentation about this plugin, you can take a look [here](%5BPLUGIN%5D-Version-Resolution)
 
 ## Guidelines
-you should follow these guidelines as mutch as possible
+you should follow these guidelines as much as possible
  1. A feature that includes a tick function should be disabled by default and have an enable function
  2. Use [smithed's datapack conventions](https://docs.smithed.dev/conventions/index.html) (eg. namespacing)
  3. Follow the version resolution for maximum compatability
