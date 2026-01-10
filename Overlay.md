@@ -15,7 +15,10 @@ function #theblackswitch:<version>/overlay/add
 - <ins>priority</ins>: The priority of the overlay. One of: persistent|conditional|notification|override (more info [later](#Priority))
 - <ins>id</ins>: the id of this overlay, used to refrence it later
 
-Please note that once calling the function, the arguments will be removed from the storage!
+Please note that the arguments will be cleared from the storage by the next tick!
+
+
+
 
 ### Context:
 - Should run as the player which should receive the overlay
@@ -31,7 +34,7 @@ function #theblackswitch:<version>/overlay/modify
 - <ins>texture</ins>: The replacing overlay texture
 - <ins>id</ins>: The id of the overlay to modify
 
-Please note that once calling the function, the arguments will be removed from the storage!
+Please note that the arguments will be cleared from the storage by the next tick!
 
 ### Context:
 - Should run as the player whose overlay should be modified
@@ -46,7 +49,7 @@ function #theblackswitch:<version>/overlay/remove
 ### Arguments:
 - <ins>id</ins>: The id of the overlay to remove
 
-Please note that once calling the function, the arguments will be removed from the storage!
+Please note that the arguments will be cleared from the storage by the next tick!
 
 ### Context:
 - Should run as the player whose overlay should be removed
