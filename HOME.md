@@ -2,6 +2,9 @@ Welcome to the switch-lib documentation. Here you can find short refrences and e
 
 **NOTE: in this wiki, everything between <> needs to be replaced with an appropriate value**
 
+# 🖥️Instalation
+  To combine this library with your datapack, just unzip the release and move the ``theblackswitch`` namespace into your datapack. Next add ``#theblackswitch:load`` to your minecraft load tag and boom you're done :)
+
 # 📈using the features
   For performance reasons not all features (especially ticking ones) are enabled by default. You can enable them by running ``#theblackswitch:<version>/<feature>/enable`` or by running one of the functions added by this feature (if applicable)
 
