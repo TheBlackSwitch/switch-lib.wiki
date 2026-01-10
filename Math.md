@@ -3,7 +3,7 @@ Calculate things! For more information I'll refer to your local school :P
 # Usage
 
 ## Sqrt
-To calculate the sqrt, you can run:
+To calculate the sqrt, you can run the code below. This library uses a newtionian approximation to calculate the value of the square root.
 ```mcfunction
 scoreboard players set #precision tbs.math <precision>
 scoreboard players set #a tbs.math <input_value>
