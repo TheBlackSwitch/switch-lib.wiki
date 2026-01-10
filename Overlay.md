@@ -1,7 +1,7 @@
 Screen overlays are useful to pass data to the user in a stylish manner. As a result, this library contains a very extensive API for that.
 
 # Usage
-In this library, overlays work much like attributes. You create one with an ID and then you use that ID to modify or remove it. This allows for more optimized code for each specific use-case.
+In this library, overlays work much like attributes. You create one with an ID and then you use that ID to modify or remove it. This allows to specifically optimize each function.
 
 ## Creating an overlay
 To create an overlay you can run store your arguments in the storage ``theblackswitch:overlay`` and run the function as the target player:
