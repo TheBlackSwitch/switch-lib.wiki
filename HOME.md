@@ -2,10 +2,10 @@ Welcome to the switch-lib documentation. Here you can find short refrences and e
 
 **NOTE: in this wiki, everything between <> needs to be replaced with an appropriate value**
 
-# 🖥️Instalation
+# 🖥️Installation
   To combine this library with your datapack, just unzip the release and move the ``theblackswitch`` namespace into your datapack. Next add ``#theblackswitch:load`` to your minecraft load tag and boom you're done :)
 
-# 📈using the features
+# ✨Using the features
   For performance reasons not all features (especially ticking ones) are enabled by default. You can enable them by running ``#theblackswitch:<version>/<feature>/enable`` or by running one of the functions added by this feature (if applicable)
 
 # 📎Vscode snippets:
@@ -22,7 +22,7 @@ When **multiple datapacks** include this library, they can all **depend** on **d
 
 Due to each file being moved to a versioned folder the location of each file will change every time this library updates. This can get very annoying when updating the library version of a big datapack since you now have to go through each file and change all refrences to the library. To solve this problem, I've written a plugin for the pre-compiler [beet](https://mcbeet.dev) (PS: you should definetly check out beet, it's very cool!). Documentation about the plugin can be found [here](plugin-version-aliases)
 
-# 📄documentation:
+# 📄Documentation:
  - [Movement Predicates](Movement-Predicates)
  - [Player ID System](Player-ID)
  - [Scoreboard Slowtick](Slow-Tick)
