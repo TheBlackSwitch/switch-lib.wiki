@@ -18,13 +18,14 @@ function #theblackswitch:<version>/easing/init
 - <ins>ease</ins>: The easing function to use, we currently have: linear|ease_in|ease_out|ease_in_out
 - <ins>callback</ins>: (Optional) A command to run once the animation is finished
 
-Please note that the arguments will be cleared from the storage by the next tick!
+> [!WARNING]
+> The arguments will be cleared from the storage by the next tick!
 
 ### Context:
 This function should run **as** the target entity you want to animate
 
-### Additional Note:
-⚠️ **DO NOT KILL THE ENTITY WHILE IT'S ANIMATING**: Stop the animation first and then kill the entity ⚠️
+> [!CAUTION]
+>⚠️ **DO NOT KILL THE ENTITY WHILE IT'S ANIMATING**: Stop the animation first and then kill the entity ⚠️
 
 ## Stopping an animation
 To stop an animation immediately, you can run:
