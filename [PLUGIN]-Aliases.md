@@ -2,7 +2,7 @@ I've written a beet plugin that solves the issue of having to change all refrenc
 
 The plugin solves the issue by using aliases instead of writing a version directly. These aliases will get replaced on build with the data specified in your beet config file. I've made the plugin very versatile so it can be used for many more applications.
 
-> [tip!]
+> [!TIP]
 > This plugin is now also compatable with ``.bolt`` files
 
 # Usage
