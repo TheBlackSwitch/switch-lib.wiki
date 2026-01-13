@@ -1,3 +1,5 @@
+**Available since version 2.0**
+
 The movement easing API is used to slowly interpolate any entity between positions and rotations. This can be useful when for example making dynamic animations that are determined by environmental factors of your minecraft world.
 
 # Usage
