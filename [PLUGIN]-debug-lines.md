@@ -4,6 +4,9 @@ execute if score #tbs-v2.0.debug_enabled tbs.server_data matches 1 run tellraw @
 ```
 As you can see, this gets clunky very fast so I wrote a small plugin that makes this a lot cleaner
 
+> [!TIP]
+> This plugin is now also compatable with ``.bolt`` files
+
 # Config
 In your beet config file you must define a prefix and a suffix that are used to construct the final command from just a text component. The format looks like this:<br><br>
 <img src="https://theblackswitch.com/assets/images/file_structure/json_object.png" style="image-rendering: pixelated"> **meta**: the beet config's meta<br>
