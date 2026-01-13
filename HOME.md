@@ -1,6 +1,7 @@
 Welcome to the switch-lib documentation. Here you can find short references and examples on how to interact with the features of my datapack and information about the workflow and design of this library.
 
-NOTE: In this wiki, everything between <> needs to be replaced with an appropriate value.
+> [!NOTE]
+> In this wiki, everything between <> needs to be replaced with an appropriate value.
 
 # 🖥️Installation
   To combine this library with your datapack, just unzip the release and move the ``theblackswitch`` namespace into your datapack. Next add ``#theblackswitch:load`` to your Minecraft load-tag and boom, you're done :)
@@ -20,7 +21,7 @@ NOTE: In this wiki, everything between <> needs to be replaced with an appropria
 
 When multiple datapacks include this library, they can all depend on different versions of the datapack or start overriding each other. To solve this, the datapack uses a custom version resolution inspired by [lantern load's version resolution](https://lanternmc.com/docs/05-00-version-resolution). It first loads each major.minor version separately without interference (even internal tags and scores have a different namespace). Within these versions, the datapack automatically loads the latest patch version it can find; this way, it's as stable/optimized as it can be without causing compatibility issues.
 
-Due to each file being moved to a versioned folder, the location of each file will change every time this library updates. This can get very annoying when updating the library version of a big datapack since you now have to go through each file and change all references to the library. To solve this problem, I've written a plugin for the pre-compiler [beet](https://mcbeet.dev/) (PS: you should definitely check out beet, it's very cool!). Documentation about the plugin can be found [here](plugin-version-aliases)
+> Due to each file being moved to a versioned folder, the location of each file will change every time this library updates. This can get very annoying when updating the library version of a big datapack since you now have to go through each file and change all references to the library. To solve this problem, I've written a plugin for the pre-compiler [beet](https://mcbeet.dev/) (PS: you should definitely check out beet, it's very cool!). Documentation about the plugin can be found [here](plugin-version-aliases)
 
 # 📄Documentation:
  - [Movement Predicates](Movement-Predicates)
@@ -53,7 +54,7 @@ You should follow these guidelines as much as possible:
  1. A feature that includes a tick function should be disabled by default and have an enable function.
  2. Use [smithed's datapack conventions](https://docs.smithed.dev/conventions/index.html) (eg. namespacing).
  3. Follow the version resolution for maximum compatibility.
- 4. Optimize as much as possible.
+ 4. Optimize as much as possible. We use plain mcfunction files and not .bolt files (also the version resolution won't work with bolt files)
  5. When passing arguments to functions, prefer using storages instead of macros.
  6. Separate each feature in an organized folder structure.
  8. Use function tags as an interface for the user; this will also be needed for valid version resolution.
