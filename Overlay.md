@@ -15,10 +15,8 @@ function #theblackswitch:<version>/overlay/add
 - <ins>priority</ins>: The priority of the overlay. One of: persistent|conditional|notification|override (more info [later](#Priority))
 - <ins>id</ins>: the id of this overlay, used to refrence it later
 
-Please note that the arguments will be cleared from the storage by the next tick!
-
-
-
+> [!WARNING]
+> The arguments will be cleared from the storage by the next tick!
 
 ### Context:
 - Should run as the player which should receive the overlay
@@ -34,7 +32,8 @@ function #theblackswitch:<version>/overlay/modify
 - <ins>texture</ins>: The replacing overlay texture
 - <ins>id</ins>: The id of the overlay to modify
 
-Please note that the arguments will be cleared from the storage by the next tick!
+> [!WARNING]
+> The arguments will be cleared from the storage by the next tick!
 
 ### Context:
 - Should run as the player whose overlay should be modified
@@ -49,7 +48,8 @@ function #theblackswitch:<version>/overlay/remove
 ### Arguments:
 - <ins>id</ins>: The id of the overlay to remove
 
-Please note that the arguments will be cleared from the storage by the next tick!
+> [!WARNING]
+> The arguments will be cleared from the storage by the next tick!
 
 ### Context:
 - Should run as the player whose overlay should be removed
@@ -61,7 +61,8 @@ The priority field of an overlay is used to determine which overlays should be s
 - ``conditional``: This is the second lowest priority and is reserved for overlays that may be active for a long time but are only active on a condition. You can compare this for example to a custom 'blindness' overlay in your horror dimension or a freezing effect overlay (much like the vanilla minecraft one)
 - ``persistent``: This is the lowest priority and is used for overlays that are always on the screen. This can for example be a custom HUD or background effects
 
-When multiple overlay's have the same priority, the newest overlay will be layered ontop of the older one(s).
+> [!NOTE]
+> When multiple overlay's have the same priority, the newest overlay will be layered ontop of the older one(s).
 
 # Examples
 ## A cutscene using an overlay to tell the user that it's a cutscene.
