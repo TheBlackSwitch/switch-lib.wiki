@@ -1,3 +1,5 @@
+**Available since version 2.0**
+
 This library also adds some useful custom data you can add to your item inorder to clear the item if it's in the inventory, hotbar or it's dropped...
 This can be utilized for example in custom inventories where you don't want special items to be moved to the inventory.
 
