@@ -2,6 +2,9 @@ This project uses a custom written plugin applied to beet's pipeline in order to
 
 It will do all of this automatically under the hood and has a couple of features. A simple version number in beet's config controls all the names of these folders and refrences when updating, so we can focus our time on updating features instead of updating version numbers.
 
+> [!WARNING]
+> As of now, the plugin isn't compatable (yet) with bolt generated files. This also includes using bolt to generate files in mcfunction files!.
+
 # 📄Automatic File Versioning
 When multiple instances of the datapack are loading, it's possible for versions to start overriding files from eachother. To solve this, we put all files in a folder containing the version, so ``theblackswitch:v2.0/patch-0/tick`` instead of ``theblackswitch:tick``. This can become tedious and confusing very quickly. 
 
