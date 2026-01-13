@@ -8,6 +8,7 @@ When multiple instances of the datapack are loading, it's possible for versions 
 This plugin solves the issue by doing it for you! Each file in your main namespace folder (indicated by the id field in your beet config file) will get moved to a version folder. This folder is determined by the semantic version number written in the beet.json or beet.yml config. 
 > [!NOTE]
 > Tag files will only be moved to a major.minor folder and will not contain the patch whilst other files will also be moved to a patch sub-folder.
+
 Sometimes you do not want to resolve a file to a versioned folder. This can be done by adding ``@noresolve`` anywhere in a function file or by adding ``"resolve":false`` to a json file.
 
 # ⛓️Automatic Refrence Versioning
