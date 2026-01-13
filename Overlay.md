@@ -1,3 +1,5 @@
+**Available since version 2.0**
+
 Screen overlays are useful to pass data to the user in a stylish manner. As a result, this library contains a very extensive API for that.
 
 # Usage
