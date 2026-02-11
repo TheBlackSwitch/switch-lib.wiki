@@ -15,9 +15,9 @@ Welcome to the switch-lib documentation. Here you can find short references and 
 
 # 🏷️Versioning:
   The datapack uses [semantic versioning](https://semver.org/): major.minor.patch:
-  - The major increases for every complete rewrite or big changes that require attention (this number makes you feel bad when it increases)
-  - The minor increases for breaking changes that are not backwards compatible or new features (this number makes you feel excited when it increases)
-  - The patch increases for bug fixes or optimizations that are backwards compatible (this number silently increases without you noticing)
+  - The major increases for every complete rewrite or big changes that require attention
+  - The minor increases for breaking changes that are not backwards compatible
+  - The patch increases for bug fixes or optimizations that are backwards compatable. New features are also included here because it technically makes sense although this may seem unconventional.
 
 When multiple datapacks include this library, they can all depend on different versions of the datapack or start overriding each other. To solve this, the datapack uses a custom version resolution inspired by [lantern load's version resolution](https://lanternmc.com/docs/05-00-version-resolution). It first loads each major.minor version separately without interference (even internal tags and scores have a different namespace). Within these versions, the datapack automatically loads the latest patch version it can find; this way, it's as stable/optimized as it can be without causing compatibility issues.
 
