@@ -12,6 +12,7 @@ This page will contain a nice overview of all changes and new features added to 
 **Bug fixes**
 - Fixed a critical issue with the player ID system that would generate a new player ID every new switch lib update. Luckly I've fixed this right in time so this should have no consequences
 - Fixed an issue with overlays where the data isn't initialized correctly causing all uninitialized player to get all overlays from other players
+- Fixed a crash due to copper armor not existing prior to 1.21.9
 
 <br><br>
 # 2.0.0 (10/01/2026)
