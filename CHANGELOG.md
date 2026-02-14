@@ -2,7 +2,7 @@ This page will contain a nice overview of all changes and new features added to 
 
 <br><br>
 
-# V2.0.1 (11/02/2026)
+# v2.0 patch-1 (11/02/2026)
 **Small Features**
 - Added new events: 
     - block_placed => when an item is used on a block
@@ -15,7 +15,7 @@ This page will contain a nice overview of all changes and new features added to 
 - Fixed a crash due to copper armor not existing prior to 1.21.9
 
 <br><br>
-# 2.0.0 (10/01/2026)
+# v2.0 patch-0 (10/01/2026)
 Initial release
 
 <br><br>
