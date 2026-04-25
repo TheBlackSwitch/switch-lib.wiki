@@ -115,6 +115,6 @@ scoreboard players add @s toast.frame 1
 # Enabling
 This feature needs to be enabled using
 ```mcfunction
-function #theblackswitch:v2.0/overlay/enable
+function #theblackswitch:<version>/overlay/enable
 ```
 This feature doesn't use a ticking function, however, it does run when the player changes it's inventory and thus, can create some overhead.
