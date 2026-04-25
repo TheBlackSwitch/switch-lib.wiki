@@ -1,6 +1,6 @@
 **Available since v2.0 patch-2**
 
-The loaded packs features can be used to store the current version of a datapack whilst keeping the history of all installed versions of a certain datapack. 
+The loaded packs feature can be used to store the current version of a datapack whilst keeping the history of all installed versions of a certain datapack. 
 
 This can be useful for example when introducing a breaking change. You can then use this feature to check if an older version of your datapack was present before and quickly migrate all the old (outdated) data.
 
