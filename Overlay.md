@@ -6,7 +6,7 @@ Screen overlays are useful to pass data to the user in a stylish manner. As a re
 In this library, overlays work much like attributes. You create one with an ID and then you use that ID to modify or remove it. This allows to specifically optimize each function.
 
 ## Creating an overlay
-To create an overlay you can run store your arguments in the storage ``theblackswitch:overlay`` and run the function as the target player:
+To create an overlay you can store your arguments in the storage ``theblackswitch:overlay`` and run the function as the target player:
 ```mcfunction
 data merge storage theblackswitch:overlay {<args>}
 function #theblackswitch:<version>/overlay/add
