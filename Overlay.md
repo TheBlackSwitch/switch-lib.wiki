@@ -24,7 +24,7 @@ function #theblackswitch:<version>/overlay/add
 - Should run as the player which should receive the overlay
 
 ## Modifying an overlay
-To modify an overlay you can run store your arguments in the storage ``theblackswitch:overlay`` and run the function as the target player:
+To modify an overlay you can store your arguments in the storage ``theblackswitch:overlay`` and run the function as the target player:
 ```mcfunction
 data merge storage theblackswitch:overlay {<args>}
 function #theblackswitch:<version>/overlay/modify
@@ -41,7 +41,7 @@ function #theblackswitch:<version>/overlay/modify
 - Should run as the player whose overlay should be modified
 
 ## Removing an overlay
-To remove an overlay you can run store your arguments in the storage ``theblackswitch:overlay`` and run the function as the target player:
+To remove an overlay you can store your arguments in the storage ``theblackswitch:overlay`` and run the function as the target player:
 ```mcfunction
 data merge storage theblackswitch:overlay {<args>}
 function #theblackswitch:<version>/overlay/remove
