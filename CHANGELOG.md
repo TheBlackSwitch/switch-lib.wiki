@@ -7,6 +7,13 @@ This page will contain a nice overview of all changes and new features added to 
 - add 0% chance predicate
 - add 100% chance predicate
 
+<br><br>
+
+# v2.0 patch-3 (17/06/2026)
+- update to 26.2
+
+<br><br>
+
 # v2.0 patch-2 (29/03/2026)
 **Small Features**
 - Added a new [loaded module](/TheBlackSwitch/switch-lib/wiki/Loaded-Packs). This module can be useful when migrating data between datapack versions
