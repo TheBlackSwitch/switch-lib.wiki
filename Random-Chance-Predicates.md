@@ -16,3 +16,5 @@ Chance here is a value ranging from 0 (0% chance) to 100 (100% chance)
 # play a sound with a random chance
 execute if score #5 tbs.slow_tick matches 2 if predicate theblackswitch:v2.0/patch-4/rand/80 run playsound minecraft:ui.hud.bubble_pop
 ```
+
+**This feature is always enabled and accessible**
