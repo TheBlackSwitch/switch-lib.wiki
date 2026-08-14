@@ -22,7 +22,7 @@ execute if predicate #theblackswitch:<version>/<patch>/movement_check/<movement_
 # Examples
 ```mcfunction
 # check if the player is pressing sprint
-execute if predicate #theblackswitch:v2.0/patch-0/movement/sprint
+execute if predicate theblackswitch:v2.0/patch-0/movement/sprint
 
 # check if the player isn't pressing any move buttons
 execute if predicate #theblackswitch:v2.0/patch-0/movement/none
